@@ -32,7 +32,7 @@ Here’s a curated list of projects where you can start contributing:
 | My Gallery 4u            | [Link](https://github.com/avinash201199/My-Gallery-4u)            | HTML, CSS, JavaScript      |
 | Memory Game              | [Link](https://github.com/avinash201199/Memory-Game)              | HTML, CSS, JavaScript      |
 | Free Programming Books   | [Link](https://github.com/avinash201199/Free-programming-books)   | Various                    |
-
+|Ash.Tech                  | [Link](https://github.com/mrashis06/Ash.Tech)                     |Typescript,CSS,HTML         |
 ---
 
 ## 🎉 What is Hacktoberfest?
